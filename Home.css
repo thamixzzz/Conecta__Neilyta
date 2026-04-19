@@ -1,0 +1,364 @@
+:root {
+    --purple-dark: #2a0057;
+    --purple-medium: #5f2b9b;
+    --purple-light: #d9c3f5;
+    --purple-soft: #f1e6ff;
+    --sidebar-bg: #f2e9ff;
+    --text-dark: #2c0d4b;
+    --button-bg: #5f2b9b;
+    --button-hover: #43246a;
+    --border: rgba(94, 43, 155, 0.35);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, rgba(127, 70, 214, 0.22), transparent 35%),
+                radial-gradient(circle at bottom right, rgba(97, 49, 158, 0.18), transparent 30%),
+                var(--purple-dark);
+    color: var(--text-dark);
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 300px;
+    background: linear-gradient(#d7baf8cb, #44036f);
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 84px;
+}
+
+.profile-section {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.user{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #fff, #f4e8ff);
+    border: 3px solid var(--button-bg);
+    text-align: center;
+}
+.user img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profile-section p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+.profile-section strong {
+    color: var(--button-bg);
+}
+
+.pesquisa input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 30px;
+    border: 2px solid rgba(95, 43, 155, 0.25);
+    background: #fff;
+    color: var(--text-dark);
+    outline: none;
+}
+
+.pesquisa input::placeholder {
+    color: #7b6e98;
+}
+
+.nav-menu {
+    display: grid;
+    gap: 14px;
+}
+
+.nav-item {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: var(--button-bg);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.25s ease;
+    text-align: left;
+}
+
+.nav-item:hover {
+    background: var(--button-hover);
+}
+
+
+.main-content {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #260235;
+}
+
+.planner-card {
+    width: 100%;
+    max-width: 980px;
+    background: #210034;
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    border-radius: 32px;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 24px 60px rgba(65, 34, 149, 0.26);
+    padding: 36px;
+}
+
+.planner-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+}
+
+.planner-title {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.planner-header p {
+    padding: 12px 22px;
+    border-radius: 999px;
+    background: rgba(74, 18, 138, 0.18);
+    color: var(--button-bg);
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+.meses-controle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.meses-controle button {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background 0.25s ease;
+}
+
+.meses-controle button:hover {
+    background: rgba(255, 255, 255, 0.28);
+}
+
+.meses-controle h1 {
+    font-size: 3rem;
+    letter-spacing: 6px;
+    color: #f8f3ff;
+    margin: 0;
+}
+
+.month-escolha {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+/* Estilização do select */
+.month-escolha select {
+    padding: 12px 14px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    background: rgba(255, 255, 255, 0.18);
+    color: #b79fd2;
+    font-weight: 700;
+}
+
+#yearLabel {
+    color: #f8f3ff;
+    font-weight: 600;
+    text-align: right;
+}
+
+.planner-calendario {
+    background: rgba(255, 255, 255, 0.18);
+    border: 2px solid rgba(255, 255, 255, 0.28);
+    border-radius: 26px;
+    padding: 24px;
+}
+
+.Dias-semana{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.weekdays span {
+    text-align: center;
+    text-transform: uppercase;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+}
+
+.day-cell {
+    min-height: 100px;
+    border-radius: 18px;
+    background: rgba(120, 64, 199, 0.18);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 16px;
+    color: #fff;
+}
+
+.day-cell.blank {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.day-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.23);
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.day-note {
+    min-height: 56px;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    white-space: pre-wrap;
+    outline: none;
+    cursor: text;
+}
+
+.day-note:empty::before {
+    content: "Clique e escreva";
+    color: rgba(255, 255, 255, 0.55);
+    display: block;
+}
+
+.day-note:focus {
+    outline: none;
+}
+
+.day-cell.has-date {
+    background: rgba(120, 64, 199, 0.22);
+}
+
+.day-cell:focus-within {
+    background: rgba(255, 255, 255, 0.22);
+    outline: 2px solid rgba(255, 255, 255, 0.45);
+    outline-offset: -2px;
+}
+
+.observations {
+    margin-top: 30px;
+    background: rgba(120, 64, 199, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 24px;
+    padding: 24px;
+}
+
+.observations h2 {
+    text-transform: lowercase;
+    color: #f8f3ff;
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+.observations textarea {
+    width: 100%;
+    min-height: 120px;
+    border: none;
+    border-radius: 20px;
+    padding: 18px;
+    resize: vertical;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    outline: 2px solid transparent;
+}
+
+.observations textarea::placeholder {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.observations textarea:focus {
+    outline-color: rgba(255, 255, 255, 0.35);
+}
+
+@media (max-width: 980px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .main-content {
+        padding: 24px;
+    }
+
+    .planner-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 720px) {
+    
+}
+    .sidebar {
+        padding: 20px;
+    }
+
+    .planner-card {
+        padding: 24px;
+    }
+
+    .weekdays, .grid {
+        gap: 8px;
+    }
+
+    .day-cell {
+        min-height: 72px;
+    }

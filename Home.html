@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Neilyta</title>
+    <link rel="stylesheet" href="Home.css">
+    <script src="Home.js" defer></script>
+    <!--Home referente a uma conta da coordenação-->
+    <!--Acesso a mudanças-->
+</head>
+
+<body>
+    <!--Parte principal do dashboard-->
+    <!--Nome do usuário, foto e informações-->
+ <div class="dashboard">
+    <!--Aqui é onde fica a parte esquerda da tela-->
+    <!--Parte do usuario e dos botoes-->
+    <aside class="sidebar">
+
+        <div class="perfil">
+
+            <div class="user">
+               <img src="user.jpeg" alt="Avatar do usuário" class="avatar">
+            </div>
+
+            <p>Seja bem-vindo(a):<br><strong>Nome completo do user</strong></p>
+
+        </div>
+
+        <!--Pesquisas, botoẽs-->
+        <!--Tem que implementar essa parte e direcionar o botão pra a página correspondente-->
+        <div class="pesquisa">
+            <input type="text" placeholder="Pesquisar...">
+        </div>
+
+         <nav class="nav-menu">
+                <button class="nav-item">Laboratórios</button><br>
+                <button class="nav-item">Quadra</button><br>
+                <button class="nav-item">Eventos</button><br>
+                <button class="nav-item">Avisos</button><br>
+                <button class="nav-item">Feedbacks</button><br>
+         </nav>
+
+     </aside>
+
+     <!-- Conteúdo principal -->
+     <!--Calendario do planner-->
+     <main class="main-content">
+
+     <section class="planner-card">
+         <header class="planner-header">
+         <div class="planner-titulo">
+            <p>Quadra</p>
+
+         <div class="meses-controle">
+              <button id="prevMonth" type="button">‹</button>
+              <h1 id="monthTitle">Janeiro</h1>
+              <button id="nextMonth" type="button">›</button>
+        </div>
+        </div>
+                   
+         <div class="month-escolha">
+            <select id="monthSelect"></select>
+            <span id="yearLabel"></span>
+         </div>
+
+        <div class="planner-calendario">
+            <div class="Dias-semana">
+                 <span>seg</span><span>ter</span><span>quar</span><span>quin</span><span>sex</span><span>sáb</span><span>dom</span>
+            </div>
+
+             <div class="grade" id="calendarGrid"></div>
+         </div>
+
+         <div class="observations">
+             <h2>observações:</h2>
+             <textarea placeholder="Anote aqui o que precisar..."></textarea>
+         </div>
+                
+        </section>
+     </main>
+</div>
+ </body>
+</html>
+                            

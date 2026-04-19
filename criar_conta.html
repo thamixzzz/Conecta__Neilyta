@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta</title>
+    <style>
+        body {
+    background: linear-gradient(180deg, #310054 0%, #a119d3 100%);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.container {
+    background-color: white;
+    width: 550px; 
+    padding-bottom: 40px;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden; 
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+
+header {
+    background-color: #6A0DAD; 
+    color: white;
+    padding: 10px 0;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+input{
+    background-color: #310054;
+    color: white;
+    border-radius: 25px;
+    border: none;
+    padding: 10px 50px;
+    width: 200px;
+}
+
+
+/* Botões */
+.btn {
+    background-color: #43065E;
+    color: white;
+    border: none;
+    padding: 12px 0;
+    width: 180px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px auto;
+    display: block; /* Um embaixo do outro */
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #5a0a7d;
+}
+    </style>
+
+</head>
+<!--Parte Principal-->
+<body>
+    <div class="container">
+        <form id="registerForm">
+            <header>
+                <h1>CRIAR CONTA</h1>
+            </header>
+            
+            <i data-lucide="user"></i>
+            <input type="text" id="name" name="name" required placeholder="Nome Completo"><br><br>
+            
+            <i data-lucide="mail"></i>
+            <input type="email" id="email" name="email" required placeholder="Email"><br><br>
+            
+            <i data-lucide="lock"></i>
+            <input type="password" id="password" name="password" required placeholder="Senha"><br><br>
+            
+            <button type="submit" class="btn">Criar Conta</button>
+
+            <script src="https://unpkg.com/lucide@latest"></script>
+            <script>
+                // Inicializa os ícones
+                lucide.createIcons();
+
+                // Lógica de Redirecionamento
+                const registerForm = document.getElementById('registerForm');
+
+                registerForm.addEventListener('submit', function(event) {
+                    // Impede o formulário de recarregar a página
+                    event.preventDefault();
+
+                    // O navegador só chega aqui se os campos "required" estiverem preenchidos
+                    const name = document.getElementById('name').value;
+                    const email = document.getElementById('email').value;
+                    const password = document.getElementById('password').value;
+
+                    // Verifica se todos os campos têm conteúdo
+                    if (name && email && password) {
+                        alert("Conta criada com sucesso!"); // feedback
+                        window.location.href = "Home.html";
+                    }
+                });
+            </script>
+        </form>
+    </div>
+</body>
+    
+</body>
+</html>

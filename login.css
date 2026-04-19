@@ -1,0 +1,86 @@
+body {
+    background: linear-gradient(180deg, #310054 0%, #a119d3 100%);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.container {
+    background-color: white;
+    width: 550px; 
+    padding-bottom: 40px;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden; 
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+
+header {
+    background-color: #5C068B; 
+    color: white;
+    padding: 10px 0;
+    margin-bottom: 30px;
+    
+}
+
+header h1 {
+    margin: 0;
+    font-size: 33px;
+    letter-spacing: 1px;
+}
+input{
+    background-color: #310054;
+    color: white;
+    border-radius: 25px;
+    border: none;
+    padding: 10px 50px;
+    outline: none;
+    
+}
+
+/* Botões */
+.btn {
+    background-color: #43065E;
+    color: white;
+    border: none;
+    padding: 12px 0;
+    width: 180px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px auto;
+    display: block; /* Um embaixo do outro */
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #5a0a7d;
+}
+
+.input-group {
+position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+.input-group i{
+    position: absolute;
+    left: 15px;        
+    top: 50%;        
+    transform: translateY(-50%);
+    color: white;
+    pointer-events: none;
+}
+.icon {
+    
+    position: absolute;
+    margin: 60px;
+    margin-top: 7px;
+    margin-left: 9px;
+    margin-bottom: 3px;
+    color: white;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Neilyta</title>
+    <link rel="stylesheet" href="login.css">
+     <!--LOgin base para a tela principal-->
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>LOGIN USUÁRIO</h1>
+        </header>
+
+        <form id="loginForm">
+            <div class="input-group">
+                <i data-lucide="user" class="icon"></i>
+                <input type="email" id="email" name="email" required placeholder="EMAIL"><br><br>
+                <i data-lucide="lock" class="icon"></i>
+                <input type="password" id="password" name="password" required placeholder="SENHA"><br><br>
+            </div>
+             <br>
+            <button type="submit" class="btn">ACESSAR</button>
+            <button type="button" class="btn" onclick="window.location.href='criar_conta.html'">CRIAR</button>
+                
+            <script src="https://unpkg.com/lucide@latest"></script>
+            <script>
+                lucide.createIcons();
+
+                // Lógica de Redirecionamento
+                const form = document.getElementById('loginForm');
+                
+                form.addEventListener('submit', function(event) {
+                    // Impede o envio padrão do formulário (que recarregaria a página)
+                    event.preventDefault();
+
+                    // O atributo 'required' no HTML já impede que o form seja enviado vazio.
+                    // Se o código chegou aqui, significa que os campos estão preenchidos.
+                    
+                    const email = document.getElementById('email').value;
+                    const password = document.getElementById('password').value;
+
+                    if (email && password) {
+                        // Redireciona para a Home
+                        window.location.href = "Home.html";
+                    }
+                });
+            </script>
+        </form>
+    </div>
+</body>
+</html>

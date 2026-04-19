@@ -1,0 +1,419 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+/* Estilos para a página de login */
+/*parte direita e esquerda*/
+/*Parte do bem vindos e do login*/
+.main-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+
+}
+.left-side {
+    flex: 2; 
+    background-color: #f5f5f5;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+}
+
+.welcome-text {
+    margin: auto; 
+   
+
+}
+/*Texto Seja bem-vindo*/
+.welcome-text h1 {
+    font-size: 4rem;
+    color: #2d0643;
+    line-height: 1.1;
+}
+
+/*Parte direita de login*/
+.right-side {
+    flex: 1; 
+    background-image: linear-gradient(#2d0643, #7810c2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px;
+}
+
+
+.input-group{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.login-card h2 {
+    color: #4b0082;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+}
+/*Input parte de entrada*/
+/*Email, login*/
+input {
+    width: 100%;
+    padding: 40px;
+    margin-bottom: 15px;
+    border: none;
+    border-bottom: 2px solid #761db6;
+    background: #f0f0f0;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-access {
+    background-color: #4b0082;
+    color: white;
+}
+
+.btn-create {
+    background-color: #9370db;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+/*Barra de navegaçao*/
+.top-bar {
+    background-color: #31044B; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 0 50px; 
+    height: 160px;    
+    width: 100%;
+}
+
+/*LOgo*/
+.logo-section img {
+    height: 550px;    /* Rezi de 550px para 50px para caber na barra */
+    width: auto;  
+    display: block;
+}
+
+.main-container {
+    display: flex;
+    flex: 1; 
+}
+/*Bloquinho do criar conta*/
+.container {
+   background-color: white;
+    width: 550px; 
+    padding-bottom: 40px;
+    text-align: center;
+    border-radius: 15px;
+    overflow: hidden; 
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+/*header do criar*/
+header {
+   background-color: #5C068B;
+    color: white;
+    padding: 10px 0;
+
+}
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+input{
+    background-color: #310054;
+    color: white;
+    border-radius: 25px;
+    border: none;
+    padding: 10px 48px;
+    width: 250px;
+}
+
+
+/* Botões */
+.btn {
+    background-color: #43065E;
+    color: white;
+    border: none;
+    padding: 12px 0;
+    width: 150px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px auto;
+    display: block; /* Um embaixo do outro */
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #5a0a7d;
+}
+
+.input-field {
+  display: flex;       
+  align-items: center; 
+  gap: 15px;           
+  margin-bottom: 5px; 
+  padding: 15px;
+}
+.right-side {
+    flex: 1;
+    background-image: linear-gradient(#31044B, #7A09B9);
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    justify-content: center;
+    padding: 70px;
+}
+/*Modal do login*/
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); 
+    backdrop-filter: blur(8px);    
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    display: none;
+}
+
+.modal-contentlogin {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative; 
+    height: 100px;
+    width: 100px;
+}
+.close-btnlogin {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: #a020f0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.card-login{
+    background-color: #f5f5f5;
+    width: 560px; 
+    padding-bottom: 50px;
+    text-align: center;
+    border-radius: 10px;
+    overflow: hidden; 
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+}
+.card-header-login {
+    background-color: #5C068B; 
+    color: white;
+    padding: 15px 0;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.card-header-login h2 {
+    margin: 0;
+    font-size: 30px;
+    
+}
+.close-btnlogin {
+    position: absolute;
+    right: 6px;
+    top: 40%;
+    transform: translateY(-40%);
+
+    background: #A613F8;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    width: 40px;
+    height: 35px;
+    border-radius: 5px;
+
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+.iconlog{
+    position: absolute;
+    margin: 70px;
+    margin-top: 7px;
+    margin-left: 9px;
+    margin-bottom: 3px;
+    color: white;
+}
+input{
+    width: 300px;
+}
+.btn-login{
+    background-color: #7810c2;
+    color: white;
+    padding: 8px 25px;
+
+
+}
+.nav-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 0;
+    max-width: none;
+    width: auto;
+}
+
+.btn-purple {
+    padding: 0; 
+    overflow: hidden;
+}
+
+.btn-purple a {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    padding: 8px 45px;
+    text-decoration: none;
+    color: rgb(255, 254, 255);
+    background-color: #7810c2;
+}
+
+.modal-overlay {
+    display: none; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(45, 6, 67, 0.4); /* Roxo meio transparente */
+    
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+.btn-conheca {
+    background-color: #7810c2;
+    color: white;
+    padding: 8px 25px;
+
+}
+
+.btn-suporte {
+    background-color: #7810c2;
+    color: white;
+    padding: 8px 25px;
+}
+
+/* O card dentro da modal */
+.card-conheca,
+.card-suporte {
+    width: 50%;
+    max-width: 1000px;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.card-header-conheca,
+.card-header-suporte {
+    background-color: #2d0643;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-body-conheca {
+    padding: 100px 400px;
+    width: auto;
+    height: 400px;
+    font-size: 1.1rem;
+    color: #2d0643;
+}
+
+.card-body-suporte {
+    padding: 200px 400px;
+    width: 400px;
+    min-height: 240px;
+    font-size: 1.1rem;
+    color: #2d0643;
+    text-align: center;
+}
+
+.close-btn{
+    background: #7810c2;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    width: 45px;
+    height: 50px;
+    border-radius: 5px;
+    text-align: center;
+}
+.card-header-conheca img{
+    height: 180px;
+    width: auto;
+    padding: 0%;
+    align-self: center;
+    text-align: center;
+}
+.card-body-suporte{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px
+}
+.card-header-suporte img{
+    height: 180px;
+    width: auto;;
+}
+
+.icon {
+    position: absolute;
+    margin: 60px;
+    margin-top: 6px;
+    margin-left: 8px;
+    margin-bottom: 3px;
+    color: white;
+}

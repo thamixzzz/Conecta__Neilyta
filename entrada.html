@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conecta Neilyta</title>
+    <link rel="stylesheet" href="entrada2.css">
+    <script src="entrada.js" defer></script>
+</head>
+
+<body>
+    <!--Header do topo, parte onde fica a logo e os botoes-->
+<header class="top-bar">
+    <div class="logo-section">
+        <img src="conecta.PNG" alt="Logo Conecta Neilyta">
+    </div>
+
+    <div class="nav-buttons"><!--Botoes-->
+        <button class="btn-conheca" onclick="abrirModal()">Conheça</button>
+        <button class="btn-login" onclick="abrirModalLogin()">Login</button>
+        <button class="btn-suporte" onclick="abrirModalSuporte()">Suporte</button>
+    </div>
+</header>
+       
+ <!--Conteudo principal, div bem do meio-->
+<main class="main-container">
+
+    <section class="left-side"> 
+
+        <div class="welcome-text">
+           <h1>&nbsp;&nbsp;&nbsp;&nbsp;Sejam <br> Bem-Vindos</h1>
+        </div>
+
+    </section>
+
+    <!--Lado direito, onde fica a tela de login-->
+     <section class="right-side">
+        <!--Vou usar as mesmas conf da tela de loguin-->
+         <div class="container">
+
+         <form id="registerForm">
+
+        <header>
+            <h1>CRIAR CONTA</h1>
+        </header><br>
+            
+            <i data-lucide="user" class="icon"></i>
+            <input type="text" id="name" name="name" required placeholder="Nome Completo"><br><br>
+            
+            <i data-lucide="mail" class="icon"></i>
+            <input type="email" id="email" name="email" required placeholder="Email"><br><br>
+            
+            <i data-lucide="lock" class="icon"></i>
+            <input type="password" id="password" name="password" required placeholder="Senha"><br><br>
+            
+            <button type="submit" class="btn">Criar Conta</button>
+
+            <script src="https://unpkg.com/lucide@latest"></script>
+        </form>
+        </div>
+
+    </section>
+
+    </main>
+        
+    <!--Aqui é a parte dos botoes conheça e etc-->
+    <!--Modal para criar o efeito de transiçao/desfoque do fundo da tela-->
+    <div id="modal-conheca" class="modal-overlay">
+
+    <div class="card-conheca">
+
+    <div class="card-header-conheca">
+         <img src="conecta.PNG" alt="Conecta Neilyta">
+         <button class="close-btn" onclick="fecharModal()">&times;</button>
+    </div>
+
+    <div class="card-body-conheca">
+           
+    </div>
+    </div>
+    </div>
+
+    <div id="modal-suporte" class="modal-overlay">
+
+    <div class="card-suporte">
+
+    <div class="card-header-suporte">
+       <img src="conecta.PNG" alt="Conecta Neilyta">
+        <button class="close-btn" onclick="fecharModalSuporte()">&times;</button>
+    </div>
+
+    <div class="card-body-suporte">
+
+    </div>
+    </div>
+    </div>
+
+    <div id="modal-login" class="modal-overlay">
+
+    <div class="card-login">
+
+    <div class="card-header-login">
+        <button class="close-btnlogin" onclick="fecharModalLogin()">&times;</button>
+         <h2 class="h2-login">LOGIN USUÁRIO</h2>
+    </div>
+
+     <div class="card-body-login">
+
+        <form id="loginForm">
+             <i data-lucide="user" class="iconlog"></i>
+             <input type="email" id="loginEmail" required placeholder="EMAIL"><br><br>
+
+             <i data-lucide="lock" class="iconlog"></i>
+             <input type="password" id="loginPassword" required placeholder="SENHA"><br><br>
+
+             <button type="submit" class="btn">ACESSAR</button>
+             <button type="button" class="btn" onclick="window.location.href='criar_conta.html'">CRIAR</button>
+
+                <script src="https://unpkg.com/lucide@latest"></script>
+        </form>
+    </div>
+    </div>
+    </div>
+
+
+</body>
+</html>
